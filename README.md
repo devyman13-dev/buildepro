@@ -17,3 +17,6 @@ CI / releases (GitHub Actions)
 - Every push and pull request builds the jar; download it from the run's "Artifacts".
 - To publish a release: git tag v1.0.0 && git push origin v1.0.0  -> the jar is attached to a GitHub Release automatically.
 - Add your API keys locally only; never commit config/builderpro.json.
+
+Mod Menu
+- With Mod Menu installed, open Mods -> BuilderPro -> config button to paste your API keys (masked) and toggle providers.

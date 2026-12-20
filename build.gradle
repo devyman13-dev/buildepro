@@ -10,7 +10,13 @@ base {
     archivesName = project.archives_base_name
 }
 
+repositories {
+    maven { name = "Terraformers"; url = "https://maven.terraformersmc.com/" }
+}
+
 dependencies {
+    modCompileOnly "com.terraformersmc:modmenu:${project.modmenu_version}"
+
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
     mappings loom.officialMojangMappings()
     modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
