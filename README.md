@@ -2,6 +2,7 @@
 
 Commands
 - /builderpro ai <prompt>   build something in front of you
+- /builderpro key <provider> <key>   save an API key (e.g. /builderpro key groq gsk_...)
 - /builderpro providers     show provider status / cooldowns
 - /builderpro reload        reload config/builderpro.json
 - /builderpro stop          clear the pending build queue
