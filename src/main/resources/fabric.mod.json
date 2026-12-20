@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "builderpro",
+  "version": "${version}",
+  "name": "BuilderPro",
+  "description": "AI-powered builder: /builderpro ai <prompt>. Rotates between AI providers with automatic failover.",
+  "authors": ["You"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.builderpro.BuilderPro"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
